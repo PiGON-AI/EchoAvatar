@@ -61,6 +61,14 @@ wake-word of their own. Everything they feed is first-party: `media/wake/milo.on
 trained by PiGON EVOLUTIVE AI LLC on original recordings, are © PiGON EVOLUTIVE AI LLC, and are
 not derived from openWakeWord's pre-trained models.
 
+## Silero VAD (Milo's Ear)
+
+`media/ear/silero_vad.onnx` is [Silero VAD](https://github.com/snakers4/silero-vad)
+(© Silero Team), unmodified, under the **MIT License**. It tells Milo's Ear when
+you stop speaking, so a clip ends about a second after your words instead of
+waiting out a fixed limit. It runs on your machine and recognizes no words.
+Licence text: `media/ear/LICENSE-silero-vad.txt`.
+
 ## Downloaded at runtime, only if you turn on Milo's Ear
 
 - **FFmpeg** — [ffmpeg.org](https://ffmpeg.org/). Milo's Ear needs FFmpeg to
@@ -91,10 +99,8 @@ not derived from openWakeWord's pre-trained models.
   `relax-low_beats.mp3` and Xie's drift soundtrack `xie-space.mp3`:
   royalty-free tracks from [Pixabay Music](https://pixabay.com/music/). The
   library's four Austin Green originals are listed below.
-- The Halloween hum (`media/ambient/halloween.mp3`) and the Thanksgiving hum
-  (`media/ambient/thanksgiving.mp3`) — royalty-free tracks from
-  [Pixabay Music](https://pixabay.com/music/). The bundled night shift's
-  film and soundtrack (`media/screensaver/pigon.mp4`, `pigon.mp3`) and
+- PiGON's night-shift films and soundtracks (`media/screensaver/pigon-2.mp4`,
+  `pigon-2.mp3`, and the older `pigon.mp4`, `pigon.mp3`) and
   Wispie's soundtrack (`wispie-air.mp3`, in the music library) are PiGON's
   own and not third-party.
 - Reaction sound effects under `media/reactions/` (excluding
@@ -114,7 +120,6 @@ Austin), NOT under the Pixabay license:**
 
 The full audio inventory, including which assets are original PiGON EVOLUTIVE AI LLC
 works (voice recordings under `media/chatter/`, `media/breaks/`,
-`media/intro/`, `media/scrolling/`, `media/reactions/MILO/`, the ambient
-soundscapes, and the visuals and narration of the "Meet EchoAvatar" film —
+`media/intro/`, `media/scrolling/`, `media/reactions/MILO/`, and the visuals and narration of the "Meet EchoAvatar" film —
 its soundtrack is Austin Green's, above), is listed in
 [CREDITS.md](CREDITS.md).

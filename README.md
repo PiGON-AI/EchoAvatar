@@ -16,7 +16,7 @@ Claude Code, Codex, Gemini (Antigravity), and Kimi Code aloud; EchoAvatar
 plays that audio through a real-time analyser, so the avatar's motion follows
 the actual voice.
 
-[![Milo the robot, mid-chatter: "yeah yeah, I heard you, baby cakes"](images/hero-baby-cakes.png)](https://echotools.dev/#echoavatar)
+[![Milo the robot dressed as Blitzen, with antlers, a red nose and sleigh bells, mid-chatter: "yeah yeah, I heard you, baby cakes"](images/hero-baby-cakes.png)](https://echotools.dev/#echoavatar)
 
 *▶ **[Watch the full tour — Milo's four-minute film](https://echotools.dev/#echoavatar)** — or on [Instagram](https://www.instagram.com/codepeeps/).*
 
@@ -38,7 +38,7 @@ at any time:
 Speech always takes priority: if music is playing when a response arrives,
 the music stops and the response is spoken.
 
-<img src="images/two-bodies.png" width="760" alt="Milo's two bodies, side by side: the robot in his wormhole room, and the swarm resting as π in its whirl" />
+<img src="images/two-bodies.png" width="760" alt="Milo's two bodies, side by side: the robot in his wormhole room, and the swarm dressed as Blitzen among floating Christmas ornaments" />
 
 ## Getting started
 
@@ -80,7 +80,7 @@ in the package, so Milo stays light.
   👍 / 👎. It's also where you write to him.
 - **His room** — three doors along the bottom: **Menu** (two pages of
   pills: Inbox, Report bugs, Tech support, Contact, Mute, Pop out, Support
-  Milo, then music, emojis, his body, ambient, rate us, screensaver, hide),
+  Milo, then music, emojis, his body, rate us, screensaver, hide),
   the **microphone**, and the **Notebook**. A status strip shows one fact at
   a time — how he listens, which microphone, which brain, your Inbox — and
   A− / A+ resize everything (never below 11 px).
@@ -112,9 +112,9 @@ in the package, so Milo stays light.
   by hand and following the song itself: the robot's five dances (nods, jumps,
   spins, shivers, faces, words on his body), the swarm's five chill cycles.
   The season's dance and chill tracks ship inside the extension (see
-  CREDITS.md). Every other track lives in **Milo's music library**: 17
-  tracks plus Xie's and Wispie's night-shift films, about 41 MB in one
-  download. Milo offers it on your first dance, and *Get Milo's music
+  CREDITS.md). Every other track lives in **Milo's music library**: 19
+  tracks plus three night-shift films (PiGON's constellations, Xie's and
+  Wispie's), about 51 MB in one download. Milo offers it on your first dance, and *Get Milo's music
   library* in his menu fetches it from our GitHub only when you ask. Every
   track is checked against a pinned fingerprint every time it plays, every
   film when Milo's window opens, and
@@ -132,15 +132,16 @@ in the package, so Milo stays light.
   a fresh reading, and a **Check Claude usage** button that opens Claude
   Code's own Usage panel. Timing is computed locally from activity; nothing
   is stored or sent.
-- **Emoji reactions** (off by default) — emojis in a response trigger a small
+- **Emoji reactions** (on by default) — emojis in a response trigger a small
   animation and a soft bundled sound. All reaction audio ships inside the
   extension; nothing is generated or fetched at runtime.
 - **Transport controls** — pause, resume, stop, mute. Stop halts EchoVoice's
   queue too, so stopped means stopped.
 - **The night shift** (optional, on by default) — when Milo falls asleep, a
-  screensaver drifts in: PiGON's constellations (a golden lion, a winged
-  horse, a phoenix and PiGON's emerald mark) ship with him;
-  Wispie, the air spirit, and Xie, the galaxy chameleon, ride in his music library;
+  screensaver drifts in: the holiday film (a bear, a whale, a scorpion and a
+  peacock drawn in starlight) ships with him; PiGON's constellations (a
+  golden lion, a winged horse, a phoenix and PiGON's emerald mark), Wispie,
+  the air spirit, and Xie, the galaxy chameleon, ride in his music library;
   they take turns, one per shift. Each has its own soundtrack with its own speaker button — mute the shift,
   never Milo. The room dims gently the longer he sleeps, and it's gone the
   instant you're back.
@@ -152,9 +153,9 @@ in the package, so Milo stays light.
   If your system asks for reduced motion, Milo holds still (no sway, spin,
   or dance moves) while still blinking, looking at you, and speaking.
 
-**His room** — the Menu door, the microphone under him, the Notebook, and the status strip:
+**His room** — the Menu door with its search box, the microphone under him, and the Desk:
 
-<img src="images/milos-room.png" width="600" alt="Milo's room: the robot in his wormhole, the first page of menu pills (Inbox, Report bugs, Tech support, Contact, Mute, Pop out, Support Milo), the Menu door, the microphone and the Notebook door, and the status strip showing Wake word, a count of 2 and A− A+" />
+<img src="images/milos-room.png" width="600" alt="Milo's room: the swarm resting as π in its whirl, the menu open with its What do you need? search box above the pills (Inbox, Screensaver, Robot, Calendar, My music…, Report bugs), the Menu door, the microphone with the music player under it, and the Desk door" />
 
 **His notebook** — every answer on one page, and where you write to him:
 
@@ -162,7 +163,7 @@ in the package, so Milo stays light.
 
 **His office, right inside VS Code** — Tech support, with "← Milo" to come back:
 
-<img src="images/milos-office.png" width="760" alt="Milo's office inside his window: a welcome message from Milo, the Ask Milo anything box with Send, Contact and Support Milo, the ← Milo button, and a header reading EchoAvatar 1.1.0 · Visual Studio Code · Windows" />
+<img src="images/milos-office.png" width="760" alt="Milo's office inside his window: a welcome message from Milo, the Ask Milo anything box with Send, Contact and Support Milo, the ← Milo button, and a header showing the EchoAvatar version, the editor and the system" />
 
 **Every partner keeps its own colors while it speaks** — the whole room
 changes with who's talking:
@@ -175,7 +176,7 @@ changes with who's talking:
 
 **And when the work stops, the night shift starts:**
 
-<img src="images/wispie-night-shift.png" width="600" alt="Wispie, the air spirit, on screensaver duty over her citadel, with the shift's own speaker button in the corner" />
+<img src="images/night-shift-holiday.png" width="600" alt="The holiday night shift: a peacock drawn in starlight, with the shift's own speaker button in the corner" />
 
 ## Milo's ear — the three field rules
 
@@ -230,7 +231,7 @@ We'd rather tell you than have you find out.
   Milo's ear (an on-device speech runtime, ~19 MB, used only if you turn the
   ear on), the night shift's film, and the season's music. Milo went on a diet:
   every other track moved to his music library, which downloads only if you
-  ask (about 41 MB, once).
+  ask (about 51 MB, once).
 - **Battery:** we measured it once, honestly, on a gaming laptop driving an
   external monitor: with Milo's window open and idle, the machine drew about
   **10 W more** than with it closed (50 → 61 W). On that machine the discrete
@@ -258,8 +259,8 @@ to talk or the wake word, off by default) needs FFmpeg
 to read your microphone; if your machine doesn't already have it, EchoAvatar
 offers to download a pinned build from GitHub — it tells you first, and the
 archive and the extracted binary are both SHA-256-verified against hard-coded
-digests before anything is used, and the engine again before every start and every time it opens your microphone. *Get Milo's music library* fetches 17
-tracks and Xie's and Wispie's films with their music (~41 MB, one zip) from
+digests before anything is used, and the engine again before every start and every time it opens your microphone. *Get Milo's music library* fetches 19
+tracks and three night-shift films with their music (~51 MB, one zip) from
 our GitHub, every file
 verified against a fingerprint pinned in the code: each track every time it
 plays, each film when Milo's window opens.
@@ -271,6 +272,9 @@ he's docked, so he can answer for your exact setup. Nothing else: no file
 names, folder paths, code or user names. The office takes typed text only;
 what you type there goes to `echotools.dev`, which keeps office
 conversations and uses them to improve Milo (see the privacy policy there).
+The office may ask once, in a small card, "How is EchoTools doing for you?"
+If you tap an answer, the site keeps only that answer, the day, and that it
+came from VS Code; the × closes it and sends nothing.
 If you choose **Remember me**, your
 name and email are kept in your editor's secure keychain and handed only to
 `echotools.dev`; **Forget me in Milo's office** in his menu erases them from

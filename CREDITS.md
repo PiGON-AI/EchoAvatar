@@ -1,13 +1,14 @@
 # Credits
 
 EchoAvatar ships with bundled audio and art; nothing is streamed or generated
-at runtime. Only the season's two tracks ship inside the package. Every
+at runtime. Only the season's four tracks ship inside the package. Every
 other track lives in **Milo's music library**, downloaded only when you ask
 for it (see DISCLOSURES.md). Its credits are listed here too.
 
 ## Music — this season's dance and chill (inside the package)
 
-`media/dance/dance-thanksgiving.mp3`, `media/relax/relax-thanksgiving.mp3`
+`media/dance/dance-christmas.ogg`, `media/dance/dance-christmas-2.ogg`,
+`media/relax/relax-christmas.ogg`, `media/relax/relax-christmas-2.ogg`
 
 Royalty-free music from **[Pixabay](https://pixabay.com/music/)**, used under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/), which
@@ -64,28 +65,41 @@ not offered for standalone download.
 `media/reactions/MILO/*.mp3` — Milo's own voice (laughter, chuckles, gasps, a
 cleared throat), rendered with ElevenLabs and owned by PiGON EVOLUTIVE AI LLC.
 
-## Ambient rooms
-
-`media/ambient/lobby.mp3`, `media/ambient/halls.mp3` — PiGON's own soundscapes,
-the same ones you hear on pigon.ai, owned by PiGON EVOLUTIVE AI LLC.
-`media/ambient/halloween.mp3` — the Halloween hum, a royalty-free track from
-**[Pixabay](https://pixabay.com/music/)**, used under the Pixabay Content License.
-`media/ambient/thanksgiving.mp3` — the Thanksgiving hum, a 60-second loop cut
-from a royalty-free track from **[Pixabay](https://pixabay.com/music/)**, used
-under the Pixabay Content License.
+`media/emoji/*.mp3` — the sounds of Milo's emoji reactions ("awesome", "we did
+it", "you got this" and the rest): Milo's voice lines rendered with ElevenLabs
+and owned by PiGON EVOLUTIVE AI LLC, together with royalty-free sound effects
+from **[Pixabay](https://pixabay.com/sound-effects/)**, used under the Pixabay
+Content License.
 
 ## Seasonal art
 
-`media/halloween/` and `media/thanksgiving/` — Milo's costumes and the sets
-that float in his room (pumpkins, ghosts, leaves, pies and the rest): made by
+`media/christmas/` — Milo's Christmas sprites (snowflakes, presents, little
+elves, sleighs and the rest), and his Elf, Santa and Blitzen costumes: made by
+PiGON AI, owned by PiGON EVOLUTIVE AI LLC. The sprites come from EchoTools'
+shared art folder, the same pictures in every extension.
+Halloween's and Thanksgiving's room sets (pumpkins, ghosts, leaves, pies and the rest)
+left the package in 1.4.0 and wait in the shared art folder for their next season:
+made by PiGON AI, owned by PiGON EVOLUTIVE AI LLC. Their costumes are drawn in code.
+
+## Milo's face
+
+`media/milo-face/` — Milo's new face: his expressions, the emojis he
+becomes, the word sprites and the particles of his reactions. Made by
 PiGON AI, owned by PiGON EVOLUTIVE AI LLC.
 
 ## The night shift — PiGON, PokieVault ©, Xie © and Wispie ©
 
-`media/screensaver/pigon.mp4` — PiGON's constellations: a golden lion, a
+`media/screensaver/pigon-2.mp4` — the 1.4.0 night shift, PiGON's holiday
+constellations: a bear, a whale, a scorpion and a peacock drawn in starlight,
+PiGON's emerald mark and "Happy Holidays". Made by PiGON AI, © 2026 PiGON
+EVOLUTIVE AI LLC, all rights reserved (see LICENSE). `media/screensaver/pigon-2.mp3`
+is its soundtrack, PiGON's own music, © 2026 PiGON EVOLUTIVE AI LLC. It plays only while the film holds the shift, and the Mute
+pill silences it like everything else.
+
+`pigon.mp4` (left the package in 1.4.0 and returns in Milo's music library) — PiGON's constellations: a golden lion, a
 winged horse and a phoenix drawn in starlight, and PiGON's emerald mark. Made
 by PiGON AI, © 2026 PiGON EVOLUTIVE AI LLC, all rights reserved (see LICENSE).
-`media/screensaver/pigon.mp3` — its soundtrack, PiGON's own music, © 2026
+`pigon.mp3` — its soundtrack, PiGON's own music, © 2026
 PiGON EVOLUTIVE AI LLC. It plays only while the film holds the shift, and the
 Mute pill silences it like everything else.
 
@@ -118,8 +132,6 @@ owned by PiGON EVOLUTIVE AI LLC:
 - `media/breaks/*.mp3` — the break check-ins (90 minutes / 3 hours / 5 hours).
 - `media/scrolling/audio-1.mp3` — the scroll-tease line.
 - `media/reactions/MILO/*.mp3` — Milo's vocal reactions (see above).
-- `media/ambient/lobby.mp3`, `media/ambient/halls.mp3` — the pigon.ai
-  soundscapes (see above).
 
 ## Code
 

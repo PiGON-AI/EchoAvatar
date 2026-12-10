@@ -1,5 +1,60 @@
 # Changelog
 
+## 1.4.0, Christmas
+
+> **Milo says:** When I think a note in your Inbox should be approved or forgotten, I'll point you to it. You decide there, with the whole note in front of you.
+
+- **A new, more expressive face.** Milo has eyes, eyebrows and a mouth
+  now, and his whole face and body move with his reactions and his
+  voice. He reacts to more emojis too, up to seven in one reply.
+- **A winter crystal swarm.** When he rests, his swarm turns to crystal
+  and drifts through winter shapes all December. When someone speaks,
+  his Brain lights up in that partner's colours. It follows your light
+  or dark theme.
+- **Swarm costumes for Christmas.** His swarm can dress up as Santa, an
+  elf or Blitzen. By default it wears the costume of the EchoVoice
+  voice you chose. To pick one yourself, open his menu and choose
+  "Choose swarm costume".
+- **A menu you search.** Open Milo's menu and type: "scr" finds the
+  screensaver, "party" finds a dance. Before you type, you see your six
+  favourites, the ones you use most. Say "desk" and his desk opens.
+- **A new screensaver for the holidays.** A bear, a whale, a scorpion
+  and a peacock drawn in starlight, ending with "Happy Holidays". The
+  old film moves to his music library.
+- **A bigger music library.** PiGON's constellations film and
+  Thanksgiving's dance and chill songs join it: 19 tracks and three
+  night-shift films, about 51 MB, still one download only when you ask.
+  What you already downloaded stays and keeps playing.
+- **A lighter Milo.** Last seasons' sprites move out of the package,
+  and the Christmas songs are a third smaller in a newer format, Opus.
+- **Ambient is gone.** Milo's background hum is retired, and the menu
+  and the package are lighter for it.
+- **Talk to Milo, and he just talks back.** When you ask by voice, he
+  answers aloud without opening his notebook. The answer is still there
+  when you open it. Typed questions open the notebook as before.
+- **Milo tells you when a friend comes online.** When Echo Chat sees a
+  friend arrive, Milo looks up and says "Austin is online." He stays quiet in
+  a call or with his window closed, and says it at most once every 30
+  seconds. Turn it off with the setting `echoavatar.announceFriends`.
+- **Emoji reactions are on by default.** When a reply has an emoji Milo
+  knows, he reacts with a small animation and a soft sound that ships inside
+  the extension. If you turned them off before, they stay off. Turn them off
+  any time from Milo's menu or the setting `echoavatar.emojiReactions`.
+- **Notes waiting in your Inbox are decided in the Inbox.** When Milo's
+  brain suggests approving, forgetting or editing a waiting note, his card
+  now names that note (its first line and who sent it, read from
+  EchoMemory) and its one button opens your Inbox, where you see the whole
+  note and decide. His window no longer approves, forgets or edits a note
+  itself, and a spoken "yes" never answers this card. If the note isn't
+  waiting anymore, the card says so and nothing changes. Before, the card
+  showed only Milo's own words under "Yes, pin it", so a waiting note could
+  word its way into an approval. Found in our own review; nobody reported it.
+- **EchoMemory asks before Milo's brain turns on.** With EchoMemory 1.2.0,
+  the one question about turning his brain on comes from EchoMemory itself,
+  and only your click there records your yes. No other extension can record
+  it for you. With an older EchoMemory, Milo asks as before. Found in our own
+  review; nobody reported it.
+
 ## 1.3.0, Thanksgiving
 
 > **Milo says:** Happy Thanksgiving, dudes! I can dress as a Pilgrim, a Pumpkin or a Turkey now, and leaves and pies can float in my room. My music moved to its own library to keep me light, and I'll show your reminders right in my window.

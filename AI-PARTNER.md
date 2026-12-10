@@ -17,7 +17,7 @@ EchoVoice itself, never lost.
 **2. Meet his room.** Three doors along the bottom: **Menu** (left; two pages
 of pills — Inbox, Report bugs, Tech support, Contact, Mute, Pop out / Dock,
 Support Milo; then Dance or Chill, Stop, My music…, Read emojis, Robot or
-Swarm, Ambient, Rate us, Screensaver, and Hide, which shows only when he
+Swarm, Rate us, Screensaver, and Hide, which shows only when he
 floats), the **microphone** (centre), and the **Notebook** (right; it reads
 "Aa" until first opened). The status strip along the bottom turns one fact at
 a time and carries the Inbox dot; A− / A+ resize everything. Both bodies are
