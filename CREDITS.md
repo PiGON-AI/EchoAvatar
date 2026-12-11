@@ -7,8 +7,8 @@ for it (see DISCLOSURES.md). Its credits are listed here too.
 
 ## Music — this season's dance and chill (inside the package)
 
-`media/dance/dance-christmas.ogg`, `media/dance/dance-christmas-2.ogg`,
-`media/relax/relax-christmas.ogg`, `media/relax/relax-christmas-2.ogg`
+`media/dance/dance-christmas.mp3`, `media/dance/dance-christmas-2.mp3`,
+`media/relax/relax-christmas.mp3`, `media/relax/relax-christmas-2.mp3`
 
 Royalty-free music from **[Pixabay](https://pixabay.com/music/)**, used under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/), which

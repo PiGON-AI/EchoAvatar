@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.4.1, Christmas fix
+
+> **Milo says:** I couldn't dance to the Christmas songs in VS Code. Sorry about that! They're back in a format every editor plays, and if a song ever won't play, I just pick another one.
+
+- **Milo dances to the Christmas songs in VS Code again.** In 1.4.0 the
+  four Christmas dance and chill tracks were in a newer format (Opus) that
+  VS Code's audio can't play, so pressing Dance in December did nothing
+  there. Other editors played them fine. They're back as MP3s.
+- **A song that won't play no longer ends the dance.** If a track can't
+  be played in your editor, Milo skips it for the rest of the session and
+  plays another one, up to three tries.
+
 ## 1.4.0, Christmas
 
 > **Milo says:** When I think a note in your Inbox should be approved or forgotten, I'll point you to it. You decide there, with the whole note in front of you.
