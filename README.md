@@ -16,7 +16,7 @@ Claude Code, Codex, Gemini (Antigravity), and Kimi Code aloud; EchoAvatar
 plays that audio through a real-time analyser, so the avatar's motion follows
 the actual voice.
 
-[![Milo the robot dressed as Blitzen, with antlers, a red nose and sleigh bells, mid-chatter: "yeah yeah, I heard you, baby cakes"](images/hero-baby-cakes.png)](https://echotools.dev/#echoavatar)
+[![Milo the robot as the Midnight Host, in a top hat, gold 2027 glasses and a curled mustache, with party blowers, streamers and confetti around him](images/hero-midnight-host.png)](https://echotools.dev/#echoavatar)
 
 *▶ **[Watch the full tour — Milo's four-minute film](https://echotools.dev/#echoavatar)** — or on [Instagram](https://www.instagram.com/codepeeps/).*
 
@@ -84,12 +84,17 @@ in the package, so Milo stays light.
   the **microphone**, and the **Notebook**. A status strip shows one fact at
   a time — how he listens, which microphone, which brain, your Inbox — and
   A− / A+ resize everything (never below 11 px).
-- **Seasons** — for Halloween and Thanksgiving, Milo dresses up and his room
-  joins in. Pick a seasonal voice in EchoVoice and the robot wears its
-  costume while it speaks, and the swarm becomes it; in season, tick the
+- **Seasons** — for Halloween, Thanksgiving, Christmas and New Year, Milo
+  dresses up and his room joins in (the holidays last until January 6).
+  For New Year he's the Midnight Host: top hat, gold 2027 glasses and a
+  mustache. His swarm becomes the Host too while that voice speaks, and
+  rests as a gold 2027. Pick a
+  seasonal voice in EchoVoice and the robot wears its costume while it
+  speaks, and the swarm becomes it; in season, tick the
   things that float in his room under Menu, Music & room. Seasonal voices
   dress him in any month. Around the holidays he says the day's greeting
-  once, in his own voice.
+  once, in his own voice. At midnight on New Year's he has a surprise for
+  you, and if you're away it waits until January 6.
 - **Milo's office** — *Tech support* opens our website's office, where Milo
   helps with setup, inside his window after a notice that says so. "← Milo"
   brings him back. See *Privacy and network use* below for exactly what it's
@@ -108,8 +113,9 @@ in the package, so Milo stays light.
   «milo stop», «hello milo» and more) are recognized entirely on your
   machine. **Read the three field rules below before judging it — tuning is
   a must.**
-- **Dance / Chill** — every bundled track has its own choreography, authored
-  by hand and following the song itself: the robot's five dances (nods, jumps,
+- **Dance / Chill** — the robot dances and the swarm chills to every track,
+  following the music as it plays; many tracks also have their own
+  choreography, authored by hand: the robot's five dances (nods, jumps,
   spins, shivers, faces, words on his body), the swarm's five chill cycles.
   The season's dance and chill tracks ship inside the extension (see
   CREDITS.md). Every other track lives in **Milo's music library**: 19
@@ -138,11 +144,12 @@ in the package, so Milo stays light.
 - **Transport controls** — pause, resume, stop, mute. Stop halts EchoVoice's
   queue too, so stopped means stopped.
 - **The night shift** (optional, on by default) — when Milo falls asleep, a
-  screensaver drifts in: the holiday film (a bear, a whale, a scorpion and a
-  peacock drawn in starlight) ships with him; PiGON's constellations (a
-  golden lion, a winged horse, a phoenix and PiGON's emerald mark), Wispie,
-  the air spirit, and Xie, the galaxy chameleon, ride in his music library;
-  they take turns, one per shift. Each has its own soundtrack with its own speaker button — mute the shift,
+  screensaver drifts in: the New Year film (a bear, a whale, a scorpion, a
+  peacock and a phoenix drawn in starlight, and "Happy 2027") ships with
+  him; PiGON's constellations (a golden lion, a winged horse, a phoenix and
+  PiGON's emerald mark), Wispie, the air spirit, and Xie, the galaxy
+  chameleon, ride in his music library; they take turns, one per shift.
+  Each has its own soundtrack with its own speaker button — mute the shift,
   never Milo. The room dims gently the longer he sleeps, and it's gone the
   instant you're back.
 - **Keyboard and screen readers** — run **Focus on Milo View** from the
@@ -172,11 +179,11 @@ changes with who's talking:
 
 **Everything is one click away** — the status-bar menu:
 
-<img src="images/quick-menu.png" width="600" alt="The EchoAvatar menu in four sections: Milo (open him, his introduction, idle shape, room brightness, the dance-floor archive), Listening (his ear, what he can hear, tuning, the hearing check), His brain (Milo's brain) and Help (Get help from Milo, the log, Report a problem, Suggest an idea, the walkthrough, all settings)" />
+<img src="images/quick-menu.png" width="600" alt="The EchoAvatar menu in four sections: Milo (open him, his introduction, swarm costume, room brightness, his music library), Listening (his ear, what he can hear, tuning, the hearing check), His brain (Milo's brain) and Help (Get help from Milo, the log, Report a problem, Suggest an idea, the walkthrough, all settings)" />
 
 **And when the work stops, the night shift starts:**
 
-<img src="images/night-shift-holiday.png" width="600" alt="The holiday night shift: a peacock drawn in starlight, with the shift's own speaker button in the corner" />
+<img src="images/night-shift-holiday.png" width="600" alt="The night shift: a peacock drawn in starlight, with the shift's own speaker button in the corner" />
 
 ## Milo's ear — the three field rules
 
@@ -227,7 +234,7 @@ installed, Milo offers it the first time you talk or type to him.
 
 We'd rather tell you than have you find out.
 
-- **Package:** about 27 MB to download, 41 MB on disk. Most of that is
+- **Package:** about 38 MB to download, 52 MB on disk. Most of that is
   Milo's ear (an on-device speech runtime, ~19 MB, used only if you turn the
   ear on), the night shift's film, and the season's music. Milo went on a diet:
   every other track moved to his music library, which downloads only if you

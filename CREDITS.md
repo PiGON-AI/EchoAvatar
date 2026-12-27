@@ -1,14 +1,16 @@
 # Credits
 
 EchoAvatar ships with bundled audio and art; nothing is streamed or generated
-at runtime. Only the season's four tracks ship inside the package. Every
+at runtime. Only the season's eight tracks ship inside the package. Every
 other track lives in **Milo's music library**, downloaded only when you ask
 for it (see DISCLOSURES.md). Its credits are listed here too.
 
 ## Music — this season's dance and chill (inside the package)
 
 `media/dance/dance-christmas.mp3`, `media/dance/dance-christmas-2.mp3`,
-`media/relax/relax-christmas.mp3`, `media/relax/relax-christmas-2.mp3`
+`media/relax/relax-christmas.mp3`, `media/relax/relax-christmas-2.mp3`, and the
+New Year's four: `media/dance/dance-newyear.mp3`, `media/dance/dance-newyear-2.mp3`,
+`media/relax/relax-newyear.mp3`, `media/relax/relax-newyear-2.mp3`
 
 Royalty-free music from **[Pixabay](https://pixabay.com/music/)**, used under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/), which
@@ -18,21 +20,23 @@ panel when you ask him to dance or chill.
 
 ## Milo's music library (downloaded only if you ask)
 
-17 dance and chill tracks and the two night-shift films with their
-soundtracks, 21 files in one zip, published on
-`github.com/PiGON-AI/Echotools-Runtime` (release `avatar-archive-v3`) with a
+19 dance and chill tracks and three night-shift films with their
+soundtracks, 25 files in one zip, published on
+`github.com/PiGON-AI/Echotools-Runtime` (release `avatar-archive-v4`) with a
 manifest that carries every file's checksum and these same credits. Fetched
 only from Milo's first dance or *Get Milo's music library* in his menu,
 each track verified every time it plays and each film when Milo's window
 opens, removable in one command.
 
 - `dance-1.mp3`, `dance-2.mp3`, `dance-3.mp3`, `dance-4.mp3`,
-  `dance-halloween.mp3`, `dance-summer.mp3`, `relax-1.mp3`, `relax-2.mp3`,
-  `relax-3.mp3`, `relax-4.mp3`, `relax-flow.mp3`, `relax-halloween.mp3`,
-  `relax-low_beats.mp3`: royalty-free music from
+  `dance-halloween.mp3`, `dance-summer.mp3`, `dance-thanksgiving.mp3`,
+  `relax-1.mp3`, `relax-2.mp3`, `relax-3.mp3`, `relax-4.mp3`, `relax-flow.mp3`,
+  `relax-halloween.mp3`, `relax-low_beats.mp3`, `relax-thanksgiving.mp3`: royalty-free music from
   **[Pixabay](https://pixabay.com/music/)** under the Pixabay Content License.
 - `dance-5.mp3`, `dance-austin.mp3`, `relax-5.mp3`, `relax-halloween-la.mp3`:
   Austin Green's original tracks (below).
+- PiGON's night shift: `pigon.mp4` and its soundtrack `pigon.mp3`, both PiGON
+  AI's own (© 2026 PiGON EVOLUTIVE AI LLC).
 - Xie's night shift: `xie-space.mp4`, her film (© 2026 PiGON EVOLUTIVE AI LLC,
   from PokieVault's artwork, `@pokievaults` mark), and `xie-space.mp3`, her
   drift music, a royalty-free track from Pixabay that keeps the Pixabay
@@ -71,11 +75,16 @@ and owned by PiGON EVOLUTIVE AI LLC, together with royalty-free sound effects
 from **[Pixabay](https://pixabay.com/sound-effects/)**, used under the Pixabay
 Content License.
 
+`media/newyear/midnight.mp3` — the fireworks and the cheering crowd of the
+Midnight Surprise: royalty-free sound effects from
+**[Pixabay](https://pixabay.com/sound-effects/)**, mixed by PiGON AI, used under
+the Pixabay Content License.
+
 ## Seasonal art
 
-`media/christmas/` — Milo's Christmas sprites (snowflakes, presents, little
-elves, sleighs and the rest), and his Elf, Santa and Blitzen costumes: made by
-PiGON AI, owned by PiGON EVOLUTIVE AI LLC. The sprites come from EchoTools'
+`media/christmas/` — Milo's Christmas and New Year sprites (snowflakes,
+ornaments, fireworks, confetti, champagne and the rest), and his Elf, Santa,
+Blitzen and Midnight Host costumes: made by PiGON AI, owned by PiGON EVOLUTIVE AI LLC. The sprites come from EchoTools'
 shared art folder, the same pictures in every extension.
 Halloween's and Thanksgiving's room sets (pumpkins, ghosts, leaves, pies and the rest)
 left the package in 1.4.0 and wait in the shared art folder for their next season:
@@ -89,14 +98,14 @@ PiGON AI, owned by PiGON EVOLUTIVE AI LLC.
 
 ## The night shift — PiGON, PokieVault ©, Xie © and Wispie ©
 
-`media/screensaver/pigon-2.mp4` — the 1.4.0 night shift, PiGON's holiday
-constellations: a bear, a whale, a scorpion and a peacock drawn in starlight,
-PiGON's emerald mark and "Happy Holidays". Made by PiGON AI, © 2026 PiGON
-EVOLUTIVE AI LLC, all rights reserved (see LICENSE). `media/screensaver/pigon-2.mp3`
+`media/screensaver/pigon-2027.mp4` — the 1.5.0 night shift, PiGON's New Year
+constellations: a bear, a whale, a scorpion, a peacock and a phoenix drawn in
+starlight, PiGON's emerald mark and "Happy 2027". Made by PiGON AI, © 2026 PiGON
+EVOLUTIVE AI LLC, all rights reserved (see LICENSE). `media/screensaver/pigon-2027.mp3`
 is its soundtrack, PiGON's own music, © 2026 PiGON EVOLUTIVE AI LLC. It plays only while the film holds the shift, and the Mute
 pill silences it like everything else.
 
-`pigon.mp4` (left the package in 1.4.0 and returns in Milo's music library) — PiGON's constellations: a golden lion, a
+`pigon.mp4` (in Milo's music library since 1.4.0) — PiGON's constellations: a golden lion, a
 winged horse and a phoenix drawn in starlight, and PiGON's emerald mark. Made
 by PiGON AI, © 2026 PiGON EVOLUTIVE AI LLC, all rights reserved (see LICENSE).
 `pigon.mp3` — its soundtrack, PiGON's own music, © 2026
@@ -107,7 +116,7 @@ Mute pill silences it like everything else.
 copyrighted characters from **PokieVault ©**, a game by PiGON EVOLUTIVE AI LLC
 ([@pokievaults on Instagram](https://www.instagram.com/pokievaults/)), so their
 looks and their films are © 2026 PiGON EVOLUTIVE AI LLC too. Their films ride
-in Milo's music library (above); when they are here, the three films take
+in Milo's music library (above); when they are here, all the films take
 turns, one per shift.
 
 `media/background/space.mp4`, `media/background/space-particles.mp4` — the

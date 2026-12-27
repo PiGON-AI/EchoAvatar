@@ -103,7 +103,7 @@ after tuning they fire instantly.** Never let a user judge the ear untuned.
   when the user asks (links he shows open in their browser on their click):
   the ear's FFmpeg engine (~48 MB on Windows, ~28–34 MB on macOS, asked about first,
   checksum-verified, only if no ffmpeg is already on PATH), the
-  **music library** (17 tracks and two night-shift films with their soundtracks, ~41 MB in one zip
+  **music library** (19 tracks and three night-shift films with their soundtracks, ~51 MB in one zip
   from PiGON-AI/Echotools-Runtime on GitHub, every file SHA-256-verified
   against a manifest pinned in the code, removed with "EchoAvatar: Remove
   Milo's Music Library"), and **Milo's office**
@@ -138,8 +138,8 @@ after tuning they fire instantly.** Never let a user judge the ear untuned.
 - **Hide** (a pill, only when he floats) hides him until **Open Milo** (the
   status-bar menu), the next reply, or his side-bar icon brings him back.
 - **The night shift** (screensaver) plays a muted film; its soundtrack plays
-  through Milo's own audio path. PiGON's constellations ship in the package;
-  Wispie's and Xie's films ride in Milo's music library; when present they take turns.
+  through Milo's own audio path. The New Year film ships in the package;
+  PiGON's constellations, Wispie's and Xie's films ride in Milo's music library; when present they take turns.
   It has its own speaker button and setting (`echoavatar.screensaverSound`);
   the Mute pill silences it too. **The room dims gradually over the first five
   minutes asleep** and starts bright on the next shift — by design, not a
@@ -157,8 +157,9 @@ do tell them to press the pill.
 
 ## Dance Floor 2.0 — what "Dance with Milo" actually does
 
-- **Every bundled track has its own hand-authored choreography** that follows
-  the song's position: the robot's five dances (nods, jumps, spins, sways,
+- **Many tracks have their own hand-authored choreography** that follows
+  the song's position; the rest, the season's included, get the beat-reactive
+  dance. By hand: the robot's five dances (nods, jumps, spins, sways,
   shivers, faces, and **words that appear on his body** — "LORD AUSTIN",
   "@pokievaults", "@codepeeps", "@pigon.ai" are part of the choreography, not
   a glitch), the swarm's five chill shape cycles. Pause/resume stay in step;
@@ -171,6 +172,21 @@ do tell them to press the pill.
 - **Room brightness (swarm)…** in the status-bar menu
   (`echoavatar.swarmRoomDim`) darkens the swarm's 3D room and lifts the
   swarm's glow; the robot's room is never dimmed.
+
+## New Year (December 26 to January 6)
+
+- **The Midnight Surprise:** at local midnight on New Year's, or the first
+  time the user is back with Milo on screen through January 6, fireworks fill
+  his room, a crowd cheers, he says "Happy New Year" with the user's name, and
+  he dances while the letters dance on the beat. Once a year, in one window.
+  In an EchoLive call: silent fireworks only. **Stop** ends all of it.
+- To see it again: **EchoAvatar: Celebrate the New Year**, on those days only.
+- **The name** is the one the user gave EchoMemory. If he says "friend",
+  EchoMemory isn't installed or has no name yet.
+- He shouts in the voice EchoVoice has set for him. The **Midnight Host**
+  voice in EchoVoice also dresses him: top hat, gold 2027 glasses, mustache.
+- Through January 6 the swarm rests as a gold **2027**; "Halo, no costume" in
+  Choose Swarm Costume brings the Halo back.
 
 ## Break care
 
@@ -194,7 +210,7 @@ number.
 - **Rate us** on the room's pills: ⭐ Review · 💙 Follow · ☕ Coffee; "Support
   Milo" is the coffee alone. A one-time invitation appears after 25 spoken
   replies.
-- **What it costs**: ~27 MB download, ~41 MB on disk (the intro film lives
+- **What it costs**: ~38 MB download, ~52 MB on disk (the intro film lives
   on echotools.dev and Instagram, linked from "Meet EchoAvatar"); measured ~10 W more
   with the window open on a gaming laptop with an external monitor.
   "EchoAvatar: Toggle Debug Overlay" (Command Palette) shows frame rate and

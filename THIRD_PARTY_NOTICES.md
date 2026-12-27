@@ -88,21 +88,26 @@ Licence text: `media/ear/LICENSE-silero-vad.txt`.
 **Royalty-free audio from Pixabay**, used and redistributed under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/):
 
-- The season's music inside the package, `media/dance/dance-thanksgiving.mp3`
-  and `media/relax/relax-thanksgiving.mp3`: royalty-free tracks from
+- The season's music inside the package, `media/dance/dance-christmas.mp3`,
+  `dance-christmas-2.mp3`, `dance-newyear.mp3`, `dance-newyear-2.mp3`, and
+  `media/relax/relax-christmas.mp3`, `relax-christmas-2.mp3`,
+  `relax-newyear.mp3`, `relax-newyear-2.mp3`: royalty-free tracks from
   [Pixabay Music](https://pixabay.com/music/).
 - Milo's music library (downloaded only when you ask, from
-  `github.com/PiGON-AI/Echotools-Runtime`, release `avatar-archive-v3`):
+  `github.com/PiGON-AI/Echotools-Runtime`, release `avatar-archive-v4`):
   `dance-1.mp3`, `dance-2.mp3`, `dance-3.mp3`, `dance-4.mp3`,
-  `dance-halloween.mp3`, `dance-summer.mp3`, `relax-1.mp3`, `relax-2.mp3`,
-  `relax-3.mp3`, `relax-4.mp3`, `relax-flow.mp3`, `relax-halloween.mp3`,
-  `relax-low_beats.mp3` and Xie's drift soundtrack `xie-space.mp3`:
+  `dance-halloween.mp3`, `dance-summer.mp3`, `dance-thanksgiving.mp3`,
+  `relax-1.mp3`, `relax-2.mp3`, `relax-3.mp3`, `relax-4.mp3`, `relax-flow.mp3`,
+  `relax-halloween.mp3`, `relax-low_beats.mp3`, `relax-thanksgiving.mp3` and Xie's drift soundtrack `xie-space.mp3`:
   royalty-free tracks from [Pixabay Music](https://pixabay.com/music/). The
   library's four Austin Green originals are listed below.
-- PiGON's night-shift films and soundtracks (`media/screensaver/pigon-2.mp4`,
-  `pigon-2.mp3`, and the older `pigon.mp4`, `pigon.mp3`) and
+- PiGON's night-shift films and soundtracks (`media/screensaver/pigon-2027.mp4`,
+  `pigon-2027.mp3`, and the older `pigon.mp4`, `pigon.mp3`) and
   Wispie's soundtrack (`wispie-air.mp3`, in the music library) are PiGON's
   own and not third-party.
+- The Midnight Surprise's fireworks and crowd (`media/newyear/midnight.mp3`):
+  royalty-free sound effects from [Pixabay](https://pixabay.com/sound-effects/),
+  Pixabay Content License.
 - Reaction sound effects under `media/reactions/` (excluding
   `media/reactions/MILO/`) — royalty-free effects from
   [Pixabay Sound Effects](https://pixabay.com/sound-effects/).

@@ -1,5 +1,49 @@
 # Changelog
 
+## 1.5.0, New Year
+
+> **Milo says:** Happy New Year! I've got a top hat, the shiniest 2027 glasses and a mustache, and the holidays stay with me until January 6.
+
+- **The Midnight Host.** Pick EchoVoice's new Midnight Host voice and
+  Milo wears a top hat, gold 2027 glasses and a curled mustache, with
+  party blowers, streamers and falling confetti. His swarm becomes the
+  Host too, in a HAPPY NEW YEAR hat, and his mouth moves with the
+  words. You can also choose him in "Choose swarm costume".
+- **A surprise at midnight.** When the new year arrives, fireworks fill
+  Milo's room, a crowd cheers, he wishes you a Happy New Year by the
+  name EchoMemory knows, and he dances. The letters dance too, right on the beat, then
+  leave as fireworks, your name last. Not at your desk at midnight? It
+  waits for you until January 6. In an EchoLive call you get silent
+  fireworks only, and with reduced motion a gentler show. To see it
+  again, run **EchoAvatar: Celebrate the New Year** (December 26 to
+  January 6).
+- **2027 in gold.** The swarm rests as the new year through January 6.
+  Halo comes out for the chill music, or if you pick "Halo, no costume".
+- **New Year in his room.** Fireworks, confetti and streamers, party hats
+  and blowers, popping champagne, champagne glasses and a 2027 badge
+  float in his room. Presents, candy canes, stockings, mistletoe, little
+  elves and sleighs step aside to make room.
+- **A New Year screensaver.** A bear, a whale, a scorpion, a peacock and a
+  phoenix drawn in starlight, PiGON's emerald mark and "Happy 2027", with
+  its own soundtrack. It takes the place of the "Happy Holidays" one.
+- **New Year music.** Two new dance songs and two new chill songs join
+  the Christmas ones inside the package.
+- **The holidays last until January 6.** Christmas and New Year stay
+  until the end of January 6, the same days as EchoVoice's holiday voices.
+- **He finds his voice after every call.** Milo stays silent during an
+  EchoLive call. With his ear off he could miss the end of one and stay
+  silent until his window reloaded. Now he always notices.
+- **Stop means stop.** A song that was still loading could start after
+  you pressed Stop, or play over the one you had just picked.
+- **EchoChat is one word** everywhere in Milo's settings and docs.
+- **The docs match his music library again.** Our disclosures and credits
+  still described the older one. It's 19 tracks and three night-shift
+  films with their soundtracks, about 51 MB, and only if you ask for it.
+- **Two old settings are gone.** "Idle shape" and "Speaking form" only
+  reached the particles behind his crystal swarm. His look doesn't
+  change. The welcome walkthrough now points to "Choose swarm costume",
+  not to a command that no longer exists.
+
 ## 1.4.1, Christmas fix
 
 > **Milo says:** I couldn't dance to the Christmas songs in VS Code. Sorry about that! They're back in a format every editor plays, and if a song ever won't play, I just pick another one.
@@ -44,7 +88,7 @@
 - **Talk to Milo, and he just talks back.** When you ask by voice, he
   answers aloud without opening his notebook. The answer is still there
   when you open it. Typed questions open the notebook as before.
-- **Milo tells you when a friend comes online.** When Echo Chat sees a
+- **Milo tells you when a friend comes online.** When EchoChat sees a
   friend arrive, Milo looks up and says "Austin is online." He stays quiet in
   a call or with his window closed, and says it at most once every 30
   seconds. Turn it off with the setting `echoavatar.announceFriends`.
